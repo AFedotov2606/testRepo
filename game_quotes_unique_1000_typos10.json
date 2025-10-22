@@ -1,0 +1,4002 @@
+[
+  {
+    "ID": 0,
+    "Text": "Stay in covre."
+  },
+  {
+    "ID": 1,
+    "Text": "Defend the hill!"
+  },
+  {
+    "ID": 2,
+    "Text": "Capture point B!!"
+  },
+  {
+    "ID": 3,
+    "Text": "We took the site!!"
+  },
+  {
+    "ID": 4,
+    "Text": "Hold A!"
+  },
+  {
+    "ID": 5,
+    "Text": "Guard rom B!"
+  },
+  {
+    "ID": 6,
+    "Text": "Greetings, travelr!"
+  },
+  {
+    "ID": 7,
+    "Text": "Enemies to the front."
+  },
+  {
+    "ID": 8,
+    "Text": "We took the payload!"
+  },
+  {
+    "ID": 9,
+    "Text": "Defend site B."
+  },
+  {
+    "ID": 10,
+    "Text": "War. Wr never changes."
+  },
+  {
+    "ID": 11,
+    "Text": "We took the river."
+  },
+  {
+    "ID": 12,
+    "Text": "Secure room A!!"
+  },
+  {
+    "ID": 13,
+    "Text": "Defend long!!"
+  },
+  {
+    "ID": 14,
+    "Text": "Sniper at short!!"
+  },
+  {
+    "ID": 15,
+    "Text": "Multiple hostiles at teh hill!"
+  },
+  {
+    "ID": 16,
+    "Text": "Capture the alley!"
+  },
+  {
+    "ID": 17,
+    "Text": "Capture site A."
+  },
+  {
+    "ID": 18,
+    "Text": "Defend point A."
+  },
+  {
+    "ID": 19,
+    "Text": "Go, go, go!!"
+  },
+  {
+    "ID": 20,
+    "Text": "Guard courtyard ."
+  },
+  {
+    "ID": 21,
+    "Text": "Retake the point!"
+  },
+  {
+    "ID": 22,
+    "Text": "Sniper at the jungle!"
+  },
+  {
+    "ID": 23,
+    "Text": "Capture room A!!"
+  },
+  {
+    "ID": 24,
+    "Text": "Secure the gate!!"
+  },
+  {
+    "ID": 25,
+    "Text": "Flnk ast!"
+  },
+  {
+    "ID": 26,
+    "Text": "We took A!"
+  },
+  {
+    "ID": 27,
+    "Text": "Take covre."
+  },
+  {
+    "ID": 28,
+    "Text": "We lost the gate!"
+  },
+  {
+    "ID": 29,
+    "Text": "Would you kindly?"
+  },
+  {
+    "ID": 30,
+    "Text": "Multiple hostiles at teh cortyard!!"
+  },
+  {
+    "ID": 31,
+    "Text": "Godlike."
+  },
+  {
+    "ID": 32,
+    "Text": "Ovrtime."
+  },
+  {
+    "ID": 33,
+    "Text": "Sniper at mid!!"
+  },
+  {
+    "ID": 34,
+    "Text": "Hold C!"
+  },
+  {
+    "ID": 35,
+    "Text": "By teh gods."
+  },
+  {
+    "ID": 36,
+    "Text": "Enemy at the alley!!"
+  },
+  {
+    "ID": 37,
+    "Text": "We lost the base."
+  },
+  {
+    "ID": 38,
+    "Text": "Multiple hostiles at the hill!!"
+  },
+  {
+    "ID": 39,
+    "Text": "Hostile at B."
+  },
+  {
+    "ID": 40,
+    "Text": "We took teh tunnel."
+  },
+  {
+    "ID": 41,
+    "Text": "Enemy at mid."
+  },
+  {
+    "ID": 42,
+    "Text": "Get down!"
+  },
+  {
+    "ID": 43,
+    "Text": "Hold your fire!!"
+  },
+  {
+    "ID": 44,
+    "Text": "You hav died of dysentery."
+  },
+  {
+    "ID": 45,
+    "Text": "Dfend point A!"
+  },
+  {
+    "ID": 46,
+    "Text": "incomming!!"
+  },
+  {
+    "ID": 47,
+    "Text": "Defend room B!"
+  },
+  {
+    "ID": 48,
+    "Text": "Hostile at the payload."
+  },
+  {
+    "ID": 49,
+    "Text": "Hostile at mid!!"
+  },
+  {
+    "ID": 50,
+    "Text": "snipr at teh payload!!"
+  },
+  {
+    "ID": 51,
+    "Text": "Guard tower B!!"
+  },
+  {
+    "ID": 52,
+    "Text": "Capture the site."
+  },
+  {
+    "ID": 53,
+    "Text": "We took the bridge!!"
+  },
+  {
+    "ID": 54,
+    "Text": "Push left!!"
+  },
+  {
+    "ID": 55,
+    "Text": "secuer long!!"
+  },
+  {
+    "ID": 56,
+    "Text": "Defend the tunnel!"
+  },
+  {
+    "ID": 57,
+    "Text": "I've covered wars, you know!"
+  },
+  {
+    "ID": 58,
+    "Text": "Defend bridge A."
+  },
+  {
+    "ID": 59,
+    "Text": "Secure spawn!"
+  },
+  {
+    "ID": 60,
+    "Text": "Hld mid!!"
+  },
+  {
+    "ID": 61,
+    "Text": "Sniper to the right!!"
+  },
+  {
+    "ID": 62,
+    "Text": "Sniper on the alley!!"
+  },
+  {
+    "ID": 63,
+    "Text": "Hostile at the river!!"
+  },
+  {
+    "ID": 64,
+    "Text": "Secure tower A!!"
+  },
+  {
+    "ID": 65,
+    "Text": "Fll back west!"
+  },
+  {
+    "ID": 66,
+    "Text": "We lost the jungle!"
+  },
+  {
+    "ID": 67,
+    "Text": "Defeat!"
+  },
+  {
+    "ID": 68,
+    "Text": "Capture tower A!!"
+  },
+  {
+    "ID": 69,
+    "Text": "The night is dark and full of terrors."
+  },
+  {
+    "ID": 70,
+    "Text": "Guard ally B!!"
+  },
+  {
+    "ID": 71,
+    "Text": "Hold gate ."
+  },
+  {
+    "ID": 72,
+    "Text": "Defend bridge B!!"
+  },
+  {
+    "ID": 73,
+    "Text": "What are you selling?"
+  },
+  {
+    "ID": 74,
+    "Text": "Defend site A."
+  },
+  {
+    "ID": 75,
+    "Text": "We took teh point."
+  },
+  {
+    "ID": 76,
+    "Text": "We took the site."
+  },
+  {
+    "ID": 77,
+    "Text": "Protect the payload!!"
+  },
+  {
+    "ID": 78,
+    "Text": "State your business!"
+  },
+  {
+    "ID": 79,
+    "Text": "Hostile at the tower."
+  },
+  {
+    "ID": 80,
+    "Text": "enemey t teh bridge."
+  },
+  {
+    "ID": 81,
+    "Text": "Hurry p!"
+  },
+  {
+    "ID": 82,
+    "Text": "Hostile at the hill!"
+  },
+  {
+    "ID": 83,
+    "Text": "Flank them!!"
+  },
+  {
+    "ID": 84,
+    "Text": "Ultra kill!!"
+  },
+  {
+    "ID": 85,
+    "Text": "Hail to teh king, baby."
+  },
+  {
+    "ID": 86,
+    "Text": "We lost the gate!!"
+  },
+  {
+    "ID": 87,
+    "Text": "We captured the point!"
+  },
+  {
+    "ID": 88,
+    "Text": "Suppressing fire."
+  },
+  {
+    "ID": 89,
+    "Text": "Defend ."
+  },
+  {
+    "ID": 90,
+    "Text": "snipr at teh site!"
+  },
+  {
+    "ID": 91,
+    "Text": "Stack up."
+  },
+  {
+    "ID": 92,
+    "Text": "Enemy at the point!!"
+  },
+  {
+    "ID": 93,
+    "Text": "Secure gate A."
+  },
+  {
+    "ID": 94,
+    "Text": "You must gather your party bfore venturing forth."
+  },
+  {
+    "ID": 95,
+    "Text": "enemey t teh courtyard!"
+  },
+  {
+    "ID": 96,
+    "Text": "Push rear!!"
+  },
+  {
+    "ID": 97,
+    "Text": "Incoming!"
+  },
+  {
+    "ID": 98,
+    "Text": "Here we go!"
+  },
+  {
+    "ID": 99,
+    "Text": "Stay ot of my way!"
+  },
+  {
+    "ID": 100,
+    "Text": "W lost C!"
+  },
+  {
+    "ID": 101,
+    "Text": "Secure the base!!"
+  },
+  {
+    "ID": 102,
+    "Text": "Godlike!"
+  },
+  {
+    "ID": 103,
+    "Text": "W do what we must because we can."
+  },
+  {
+    "ID": 104,
+    "Text": "Hold teh point."
+  },
+  {
+    "ID": 105,
+    "Text": "Contct east."
+  },
+  {
+    "ID": 106,
+    "Text": "Guard bridge A!!"
+  },
+  {
+    "ID": 107,
+    "Text": "What do you need?"
+  },
+  {
+    "ID": 108,
+    "Text": "Hold the courtyard."
+  },
+  {
+    "ID": 109,
+    "Text": "Move along."
+  },
+  {
+    "ID": 110,
+    "Text": "Hands to yourself, sneak thif."
+  },
+  {
+    "ID": 111,
+    "Text": "Contact west."
+  },
+  {
+    "ID": 112,
+    "Text": "Flank west!!"
+  },
+  {
+    "ID": 113,
+    "Text": "Secure the payload!!"
+  },
+  {
+    "ID": 114,
+    "Text": "Hold teh courtyard!"
+  },
+  {
+    "ID": 115,
+    "Text": "Flshbang out!!"
+  },
+  {
+    "ID": 116,
+    "Text": "Thank you for helping us help you help us all!"
+  },
+  {
+    "ID": 117,
+    "Text": "Retake the bridge!"
+  },
+  {
+    "ID": 118,
+    "Text": "Looking to trade?!"
+  },
+  {
+    "ID": 119,
+    "Text": "Stop right there, criminal scum!"
+  },
+  {
+    "ID": 120,
+    "Text": "Push lft!"
+  },
+  {
+    "ID": 121,
+    "Text": "Enemies to the rear!"
+  },
+  {
+    "ID": 122,
+    "Text": "Guard tower B."
+  },
+  {
+    "ID": 123,
+    "Text": "You must construct additional Pylons."
+  },
+  {
+    "ID": 124,
+    "Text": "Guard site A!!"
+  },
+  {
+    "ID": 125,
+    "Text": "Wlcome, traveler!"
+  },
+  {
+    "ID": 126,
+    "Text": "Secure objective A!"
+  },
+  {
+    "ID": 127,
+    "Text": "Guard twer A!!"
+  },
+  {
+    "ID": 128,
+    "Text": "Sniper at B!!"
+  },
+  {
+    "ID": 129,
+    "Text": "Multiple hostiles at the river!!"
+  },
+  {
+    "ID": 130,
+    "Text": "snipr at A."
+  },
+  {
+    "ID": 131,
+    "Text": "Monster kill!"
+  },
+  {
+    "ID": 132,
+    "Text": "Hostile at the river."
+  },
+  {
+    "ID": 133,
+    "Text": "We lost the tower!"
+  },
+  {
+    "ID": 134,
+    "Text": "Enemies to the front!"
+  },
+  {
+    "ID": 135,
+    "Text": "Retake teh tower!"
+  },
+  {
+    "ID": 136,
+    "Text": "Retake room B!"
+  },
+  {
+    "ID": 137,
+    "Text": "Defend objective B!"
+  },
+  {
+    "ID": 138,
+    "Text": "Capture tower B!!"
+  },
+  {
+    "ID": 139,
+    "Text": "Defend the courtyard."
+  },
+  {
+    "ID": 140,
+    "Text": "enemey at long!"
+  },
+  {
+    "ID": 141,
+    "Text": "Sniper to the rear."
+  },
+  {
+    "ID": 142,
+    "Text": "enemey at teh alley."
+  },
+  {
+    "ID": 143,
+    "Text": "Watch the windows."
+  },
+  {
+    "ID": 144,
+    "Text": "What do you need?!"
+  },
+  {
+    "ID": 145,
+    "Text": "snipr at teh bridge!!"
+  },
+  {
+    "ID": 146,
+    "Text": "Contact south!"
+  },
+  {
+    "ID": 147,
+    "Text": "Keep it tight!"
+  },
+  {
+    "ID": 148,
+    "Text": "It's dangerous to go alone! Take this."
+  },
+  {
+    "ID": 149,
+    "Text": "Sniper at the bridge!"
+  },
+  {
+    "ID": 150,
+    "Text": "Rampag!!"
+  },
+  {
+    "ID": 151,
+    "Text": "Secure bridge B!!"
+  },
+  {
+    "ID": 152,
+    "Text": "Guard the bridge!!"
+  },
+  {
+    "ID": 153,
+    "Text": "Secure the alley!"
+  },
+  {
+    "ID": 154,
+    "Text": "Capture bridge A!"
+  },
+  {
+    "ID": 155,
+    "Text": "We lost md!!"
+  },
+  {
+    "ID": 156,
+    "Text": "Defend the objective!"
+  },
+  {
+    "ID": 157,
+    "Text": "Watch your fire!"
+  },
+  {
+    "ID": 158,
+    "Text": "Secure long."
+  },
+  {
+    "ID": 159,
+    "Text": "W took C."
+  },
+  {
+    "ID": 160,
+    "Text": "Sty sharp!"
+  },
+  {
+    "ID": 161,
+    "Text": "We took the tower!"
+  },
+  {
+    "ID": 162,
+    "Text": "You spoony bard!!"
+  },
+  {
+    "ID": 163,
+    "Text": "Hold md."
+  },
+  {
+    "ID": 164,
+    "Text": "Multiple hostiles."
+  },
+  {
+    "ID": 165,
+    "Text": "enemey at spawn!!"
+  },
+  {
+    "ID": 166,
+    "Text": "Protect teh payload."
+  },
+  {
+    "ID": 167,
+    "Text": "Area secure!"
+  },
+  {
+    "ID": 168,
+    "Text": "Guard tower A."
+  },
+  {
+    "ID": 169,
+    "Text": "Retake the courtyard!"
+  },
+  {
+    "ID": 170,
+    "Text": "enemey spotted!!"
+  },
+  {
+    "ID": 171,
+    "Text": "Retake the room."
+  },
+  {
+    "ID": 172,
+    "Text": "Defend the base!!"
+  },
+  {
+    "ID": 173,
+    "Text": "Sniper to the north!"
+  },
+  {
+    "ID": 174,
+    "Text": "Hold point B!"
+  },
+  {
+    "ID": 175,
+    "Text": "Stay in covre!!"
+  },
+  {
+    "ID": 176,
+    "Text": "Watch the rooftops."
+  },
+  {
+    "ID": 177,
+    "Text": "We took B!"
+  },
+  {
+    "ID": 178,
+    "Text": "Welcome to the circus of value."
+  },
+  {
+    "ID": 179,
+    "Text": "We lost short!!"
+  },
+  {
+    "ID": 180,
+    "Text": "I like shorts! They're cmfy and easy to wear."
+  },
+  {
+    "ID": 181,
+    "Text": "Enemy at the base."
+  },
+  {
+    "ID": 182,
+    "Text": "Secure objective A!!"
+  },
+  {
+    "ID": 183,
+    "Text": "Secure courtyard A!!"
+  },
+  {
+    "ID": 184,
+    "Text": "A hero need not speak."
+  },
+  {
+    "ID": 185,
+    "Text": "snipr at teh gate!"
+  },
+  {
+    "ID": 186,
+    "Text": "Hold the point!!"
+  },
+  {
+    "ID": 187,
+    "Text": "Retake objective B."
+  },
+  {
+    "ID": 188,
+    "Text": "Capture gate B!!"
+  },
+  {
+    "ID": 189,
+    "Text": "Defend the hill!!"
+  },
+  {
+    "ID": 190,
+    "Text": "hostal at teh site!!"
+  },
+  {
+    "ID": 191,
+    "Text": "Hold site B!"
+  },
+  {
+    "ID": 192,
+    "Text": "Guard objective B!!"
+  },
+  {
+    "ID": 193,
+    "Text": "Contact left!"
+  },
+  {
+    "ID": 194,
+    "Text": "Guard point A!!"
+  },
+  {
+    "ID": 195,
+    "Text": "We lost teh payload!!"
+  },
+  {
+    "ID": 196,
+    "Text": "We took teh gate."
+  },
+  {
+    "ID": 197,
+    "Text": "Defend gate B!!"
+  },
+  {
+    "ID": 198,
+    "Text": "Retake objective A!"
+  },
+  {
+    "ID": 199,
+    "Text": "Cover me, reloading."
+  },
+  {
+    "ID": 200,
+    "Text": "secuer courtyard B."
+  },
+  {
+    "ID": 201,
+    "Text": "Defend the tunnel."
+  },
+  {
+    "ID": 202,
+    "Text": "Defend tower B!!"
+  },
+  {
+    "ID": 203,
+    "Text": "teh cake is a lie!"
+  },
+  {
+    "ID": 204,
+    "Text": "Retake alley A."
+  },
+  {
+    "ID": 205,
+    "Text": "secuer site A!!"
+  },
+  {
+    "ID": 206,
+    "Text": "Enemy at the gate!!"
+  },
+  {
+    "ID": 207,
+    "Text": "We took C!!"
+  },
+  {
+    "ID": 208,
+    "Text": "Secure bridge A!!"
+  },
+  {
+    "ID": 209,
+    "Text": "Sniper at the river!!"
+  },
+  {
+    "ID": 210,
+    "Text": "Multiple hostiles at teh hill."
+  },
+  {
+    "ID": 211,
+    "Text": "Flank west."
+  },
+  {
+    "ID": 212,
+    "Text": "Victory!"
+  },
+  {
+    "ID": 213,
+    "Text": "Flank front!!"
+  },
+  {
+    "ID": 214,
+    "Text": "Hold teh base!"
+  },
+  {
+    "ID": 215,
+    "Text": "We lost teh base!!"
+  },
+  {
+    "ID": 216,
+    "Text": "Welcome to the circus of value!"
+  },
+  {
+    "ID": 217,
+    "Text": "I like shorts! They're comfy and easy to wear!!"
+  },
+  {
+    "ID": 218,
+    "Text": "Need something?"
+  },
+  {
+    "ID": 219,
+    "Text": "Round start."
+  },
+  {
+    "ID": 220,
+    "Text": "Pwer verwhelming."
+  },
+  {
+    "ID": 221,
+    "Text": "Defend the room!!"
+  },
+  {
+    "ID": 222,
+    "Text": "Guard site B!"
+  },
+  {
+    "ID": 223,
+    "Text": "grenede out!!"
+  },
+  {
+    "ID": 224,
+    "Text": "Contact south!!"
+  },
+  {
+    "ID": 225,
+    "Text": "hostal at !!"
+  },
+  {
+    "ID": 226,
+    "Text": "Capture objective A."
+  },
+  {
+    "ID": 227,
+    "Text": "Sniper at long."
+  },
+  {
+    "ID": 228,
+    "Text": "secuer teh alley!!"
+  },
+  {
+    "ID": 229,
+    "Text": "Guard bridge B!"
+  },
+  {
+    "ID": 230,
+    "Text": "snipr at mid!"
+  },
+  {
+    "ID": 231,
+    "Text": "We're pinned down."
+  },
+  {
+    "ID": 232,
+    "Text": "Can't let you do that, Star Fox!"
+  },
+  {
+    "ID": 233,
+    "Text": "Defend !!"
+  },
+  {
+    "ID": 234,
+    "Text": "Sniper to the west!"
+  },
+  {
+    "ID": 235,
+    "Text": "Contact lft."
+  },
+  {
+    "ID": 236,
+    "Text": "Guard bridge A!"
+  },
+  {
+    "ID": 237,
+    "Text": "Contest the point."
+  },
+  {
+    "ID": 238,
+    "Text": "captuer site B."
+  },
+  {
+    "ID": 239,
+    "Text": "Hold the tower."
+  },
+  {
+    "ID": 240,
+    "Text": "Supprssing fire!!"
+  },
+  {
+    "ID": 241,
+    "Text": "Rip and tear, until it is done!"
+  },
+  {
+    "ID": 242,
+    "Text": "Guard objective A!!"
+  },
+  {
+    "ID": 243,
+    "Text": "Hold C!!"
+  },
+  {
+    "ID": 244,
+    "Text": "Retake gate B."
+  },
+  {
+    "ID": 245,
+    "Text": "Frag ut!!"
+  },
+  {
+    "ID": 246,
+    "Text": "The bomb has been defused!"
+  },
+  {
+    "ID": 247,
+    "Text": "Do not test me!"
+  },
+  {
+    "ID": 248,
+    "Text": "Secure the room!"
+  },
+  {
+    "ID": 249,
+    "Text": "Secure the tunnel."
+  },
+  {
+    "ID": 250,
+    "Text": "rloed."
+  },
+  {
+    "ID": 251,
+    "Text": "Guard point B."
+  },
+  {
+    "ID": 252,
+    "Text": "You spoony bard."
+  },
+  {
+    "ID": 253,
+    "Text": "Multiple hostiles at B."
+  },
+  {
+    "ID": 254,
+    "Text": "Fall back right."
+  },
+  {
+    "ID": 255,
+    "Text": "Defend pont B!!"
+  },
+  {
+    "ID": 256,
+    "Text": "We took the point!!"
+  },
+  {
+    "ID": 257,
+    "Text": "Multiple hostiles at the tower!"
+  },
+  {
+    "ID": 258,
+    "Text": "Hostile at the gate!!"
+  },
+  {
+    "ID": 259,
+    "Text": "Multiple hostiles at the jungle!"
+  },
+  {
+    "ID": 260,
+    "Text": "Multipl hostiles at mid!!"
+  },
+  {
+    "ID": 261,
+    "Text": "Push west."
+  },
+  {
+    "ID": 262,
+    "Text": "Clear the room!!"
+  },
+  {
+    "ID": 263,
+    "Text": "Defend short!"
+  },
+  {
+    "ID": 264,
+    "Text": "Contact rear!"
+  },
+  {
+    "ID": 265,
+    "Text": "Mve out."
+  },
+  {
+    "ID": 266,
+    "Text": "Hostile at B!"
+  },
+  {
+    "ID": 267,
+    "Text": "Defend the courtyard!!"
+  },
+  {
+    "ID": 268,
+    "Text": "Guard site B."
+  },
+  {
+    "ID": 269,
+    "Text": "Fall back south."
+  },
+  {
+    "ID": 270,
+    "Text": "Sty frsty!"
+  },
+  {
+    "ID": 271,
+    "Text": "We took the hill."
+  },
+  {
+    "ID": 272,
+    "Text": "Overtime!!"
+  },
+  {
+    "ID": 273,
+    "Text": "Enemies to the left!!"
+  },
+  {
+    "ID": 274,
+    "Text": "We lost mid!"
+  },
+  {
+    "ID": 275,
+    "Text": "Fall back frnt!"
+  },
+  {
+    "ID": 276,
+    "Text": "We lost the hill!!"
+  },
+  {
+    "ID": 277,
+    "Text": "Push rear."
+  },
+  {
+    "ID": 278,
+    "Text": "Guard the alley!!"
+  },
+  {
+    "ID": 279,
+    "Text": "Defend alley A!!"
+  },
+  {
+    "ID": 280,
+    "Text": "Objction."
+  },
+  {
+    "ID": 281,
+    "Text": "secuer site B!"
+  },
+  {
+    "ID": 282,
+    "Text": "Defend room B."
+  },
+  {
+    "ID": 283,
+    "Text": "Changing mag!"
+  },
+  {
+    "ID": 284,
+    "Text": "secuer objecive B!!"
+  },
+  {
+    "ID": 285,
+    "Text": "captuer courtyard A!!"
+  },
+  {
+    "ID": 286,
+    "Text": "What brings you here?"
+  },
+  {
+    "ID": 287,
+    "Text": "Guard gate B!!"
+  },
+  {
+    "ID": 288,
+    "Text": "Enemy at the hill!"
+  },
+  {
+    "ID": 289,
+    "Text": "Multiple hostiles at B!!"
+  },
+  {
+    "ID": 290,
+    "Text": "Stay viglant."
+  },
+  {
+    "ID": 291,
+    "Text": "Retake courtyard A."
+  },
+  {
+    "ID": 292,
+    "Text": "Frag out!"
+  },
+  {
+    "ID": 293,
+    "Text": "We lost the point."
+  },
+  {
+    "ID": 294,
+    "Text": "Sudden death."
+  },
+  {
+    "ID": 295,
+    "Text": "enemey at teh gate!"
+  },
+  {
+    "ID": 296,
+    "Text": "I've covered wars, you knw."
+  },
+  {
+    "ID": 297,
+    "Text": "All your base are belong to us!"
+  },
+  {
+    "ID": 298,
+    "Text": "Killing spree!!"
+  },
+  {
+    "ID": 299,
+    "Text": "Had enough yet?"
+  },
+  {
+    "ID": 300,
+    "Text": "Psh est!!"
+  },
+  {
+    "ID": 301,
+    "Text": "Hold courtyard A!"
+  },
+  {
+    "ID": 302,
+    "Text": "The bomb has been planted!"
+  },
+  {
+    "ID": 303,
+    "Text": "Secure the area."
+  },
+  {
+    "ID": 304,
+    "Text": "Retake objective A!!"
+  },
+  {
+    "ID": 305,
+    "Text": "enemey at mid!!"
+  },
+  {
+    "ID": 306,
+    "Text": "Fall back right!!"
+  },
+  {
+    "ID": 307,
+    "Text": "Hold objective B."
+  },
+  {
+    "ID": 308,
+    "Text": "Go for the eyes, Boo."
+  },
+  {
+    "ID": 309,
+    "Text": "Contact left!!"
+  },
+  {
+    "ID": 310,
+    "Text": "secuer tower B."
+  },
+  {
+    "ID": 311,
+    "Text": "Secure point A!!"
+  },
+  {
+    "ID": 312,
+    "Text": "Sniper!"
+  },
+  {
+    "ID": 313,
+    "Text": "Hold the bridge!!"
+  },
+  {
+    "ID": 314,
+    "Text": "Contact front."
+  },
+  {
+    "ID": 315,
+    "Text": "Case fire."
+  },
+  {
+    "ID": 316,
+    "Text": "Sniper at B!"
+  },
+  {
+    "ID": 317,
+    "Text": "Retake alley B."
+  },
+  {
+    "ID": 318,
+    "Text": "Retake the gate!!"
+  },
+  {
+    "ID": 319,
+    "Text": "Secure courtyard A."
+  },
+  {
+    "ID": 320,
+    "Text": "enemey at spawn!"
+  },
+  {
+    "ID": 321,
+    "Text": "Contact front!!"
+  },
+  {
+    "ID": 322,
+    "Text": "Retake the site!"
+  },
+  {
+    "ID": 323,
+    "Text": "Defend bridge B."
+  },
+  {
+    "ID": 324,
+    "Text": "Fall back left."
+  },
+  {
+    "ID": 325,
+    "Text": "covre me, reloed!!"
+  },
+  {
+    "ID": 326,
+    "Text": "Sniper at the base!!"
+  },
+  {
+    "ID": 327,
+    "Text": "Cover me, reloading!"
+  },
+  {
+    "ID": 328,
+    "Text": "Guard gate A!!"
+  },
+  {
+    "ID": 329,
+    "Text": "Multi kill!!"
+  },
+  {
+    "ID": 330,
+    "Text": "Defend teh river."
+  },
+  {
+    "ID": 331,
+    "Text": "Secure the river!"
+  },
+  {
+    "ID": 332,
+    "Text": "Guard site A!"
+  },
+  {
+    "ID": 333,
+    "Text": "Secure tower B!!"
+  },
+  {
+    "ID": 334,
+    "Text": "Sniper at the base!"
+  },
+  {
+    "ID": 335,
+    "Text": "captuer teh point!!"
+  },
+  {
+    "ID": 336,
+    "Text": "Defend courtyard A."
+  },
+  {
+    "ID": 337,
+    "Text": "Multiple hostiles at the courtyard!"
+  },
+  {
+    "ID": 338,
+    "Text": "We took the tower."
+  },
+  {
+    "ID": 339,
+    "Text": "Secure the objective!"
+  },
+  {
+    "ID": 340,
+    "Text": "secuer C!"
+  },
+  {
+    "ID": 341,
+    "Text": "Hold the gate!"
+  },
+  {
+    "ID": 342,
+    "Text": "Guard the tower!"
+  },
+  {
+    "ID": 343,
+    "Text": "Flank north."
+  },
+  {
+    "ID": 344,
+    "Text": "Hold teh bridge."
+  },
+  {
+    "ID": 345,
+    "Text": "Guard objecive A."
+  },
+  {
+    "ID": 346,
+    "Text": "Sniper on B!!"
+  },
+  {
+    "ID": 347,
+    "Text": "We lost the hill."
+  },
+  {
+    "ID": 348,
+    "Text": "Do a brrel roll!!"
+  },
+  {
+    "ID": 349,
+    "Text": "Hold position!"
+  },
+  {
+    "ID": 350,
+    "Text": "Psh front!"
+  },
+  {
+    "ID": 351,
+    "Text": "Sniper at the jungle!!"
+  },
+  {
+    "ID": 352,
+    "Text": "Dfend B!!"
+  },
+  {
+    "ID": 353,
+    "Text": "Capture alley A."
+  },
+  {
+    "ID": 354,
+    "Text": "Push front."
+  },
+  {
+    "ID": 355,
+    "Text": "secuer teh hill."
+  },
+  {
+    "ID": 356,
+    "Text": "Defend site A!"
+  },
+  {
+    "ID": 357,
+    "Text": "Defend C!"
+  },
+  {
+    "ID": 358,
+    "Text": "Secure mid!!"
+  },
+  {
+    "ID": 359,
+    "Text": "Flashbang out."
+  },
+  {
+    "ID": 360,
+    "Text": "Retake teh point."
+  },
+  {
+    "ID": 361,
+    "Text": "Sniper at spawn."
+  },
+  {
+    "ID": 362,
+    "Text": "Do not test me."
+  },
+  {
+    "ID": 363,
+    "Text": "hostal at teh alley."
+  },
+  {
+    "ID": 364,
+    "Text": "Sniper at the jungle."
+  },
+  {
+    "ID": 365,
+    "Text": "Guard room ."
+  },
+  {
+    "ID": 366,
+    "Text": "How can I help you?"
+  },
+  {
+    "ID": 367,
+    "Text": "Hold bridg B."
+  },
+  {
+    "ID": 368,
+    "Text": "Watch your back out there!"
+  },
+  {
+    "ID": 369,
+    "Text": "Thank you Mario! But our princess is in another castle."
+  },
+  {
+    "ID": 370,
+    "Text": "secuer pint B!"
+  },
+  {
+    "ID": 371,
+    "Text": "Hold room A."
+  },
+  {
+    "ID": 372,
+    "Text": "We lost B."
+  },
+  {
+    "ID": 373,
+    "Text": "cant let you do that, Star Fox."
+  },
+  {
+    "ID": 374,
+    "Text": "Secure the alley."
+  },
+  {
+    "ID": 375,
+    "Text": "Hold pint B."
+  },
+  {
+    "ID": 376,
+    "Text": "Defend spawn."
+  },
+  {
+    "ID": 377,
+    "Text": "Double kill!"
+  },
+  {
+    "ID": 378,
+    "Text": "You must construct additional Pylons!"
+  },
+  {
+    "ID": 379,
+    "Text": "Defend teh objecive."
+  },
+  {
+    "ID": 380,
+    "Text": "Defend teh bridge!"
+  },
+  {
+    "ID": 381,
+    "Text": "We lost B!"
+  },
+  {
+    "ID": 382,
+    "Text": "You require more Vespene Gas."
+  },
+  {
+    "ID": 383,
+    "Text": "Heroes never die."
+  },
+  {
+    "ID": 384,
+    "Text": "Hold alley B."
+  },
+  {
+    "ID": 385,
+    "Text": "Flank wst!"
+  },
+  {
+    "ID": 386,
+    "Text": "Hostile at long."
+  },
+  {
+    "ID": 387,
+    "Text": "Flnk north!"
+  },
+  {
+    "ID": 388,
+    "Text": "Guard tower B!"
+  },
+  {
+    "ID": 389,
+    "Text": "Retake teh point!!"
+  },
+  {
+    "ID": 390,
+    "Text": "We tok long!"
+  },
+  {
+    "ID": 391,
+    "Text": "We lost B!!"
+  },
+  {
+    "ID": 392,
+    "Text": "Changing mag!!"
+  },
+  {
+    "ID": 393,
+    "Text": "We took the river!"
+  },
+  {
+    "ID": 394,
+    "Text": "We took A."
+  },
+  {
+    "ID": 395,
+    "Text": "Hld B!"
+  },
+  {
+    "ID": 396,
+    "Text": "Capture the tower!!"
+  },
+  {
+    "ID": 397,
+    "Text": "Area secure."
+  },
+  {
+    "ID": 398,
+    "Text": "Hold tower A!!"
+  },
+  {
+    "ID": 399,
+    "Text": "Do a barrel roll!"
+  },
+  {
+    "ID": 400,
+    "Text": "Guard teh tower."
+  },
+  {
+    "ID": 401,
+    "Text": "Victory!!"
+  },
+  {
+    "ID": 402,
+    "Text": "Nothing is true; everything is permitted."
+  },
+  {
+    "ID": 403,
+    "Text": "Secure site B."
+  },
+  {
+    "ID": 404,
+    "Text": "Multiple hostiles at the point."
+  },
+  {
+    "ID": 405,
+    "Text": "secuer teh gate!"
+  },
+  {
+    "ID": 406,
+    "Text": "We're pinned down!"
+  },
+  {
+    "ID": 407,
+    "Text": "Two targets down."
+  },
+  {
+    "ID": 408,
+    "Text": "Watch the rooftops!"
+  },
+  {
+    "ID": 409,
+    "Text": "Enemy at A!!"
+  },
+  {
+    "ID": 410,
+    "Text": "secuer room A."
+  },
+  {
+    "ID": 411,
+    "Text": "Capture the courtyard."
+  },
+  {
+    "ID": 412,
+    "Text": "Sniper at A!"
+  },
+  {
+    "ID": 413,
+    "Text": "Secure spawn!!"
+  },
+  {
+    "ID": 414,
+    "Text": "Enemies to the west."
+  },
+  {
+    "ID": 415,
+    "Text": "Multiple hostiles at teh site!!"
+  },
+  {
+    "ID": 416,
+    "Text": "Defend tower B!"
+  },
+  {
+    "ID": 417,
+    "Text": "Capture the room."
+  },
+  {
+    "ID": 418,
+    "Text": "Hold site B."
+  },
+  {
+    "ID": 419,
+    "Text": "Hostile at the tower!!"
+  },
+  {
+    "ID": 420,
+    "Text": "snipr at teh courtyard!!"
+  },
+  {
+    "ID": 421,
+    "Text": "Hostile at the jungle."
+  },
+  {
+    "ID": 422,
+    "Text": "Flank them."
+  },
+  {
+    "ID": 423,
+    "Text": "Sniper to the north!!"
+  },
+  {
+    "ID": 424,
+    "Text": "Defend spawn!"
+  },
+  {
+    "ID": 425,
+    "Text": "hostal at teh gate!"
+  },
+  {
+    "ID": 426,
+    "Text": "Sniper on the roof."
+  },
+  {
+    "ID": 427,
+    "Text": "Enemy at mid!"
+  },
+  {
+    "ID": 428,
+    "Text": "Sniper to the east!!"
+  },
+  {
+    "ID": 429,
+    "Text": "enemey at teh bridge!!"
+  },
+  {
+    "ID": 430,
+    "Text": "enemey at teh tunnel!!"
+  },
+  {
+    "ID": 431,
+    "Text": "Multiple hostiles at short!!"
+  },
+  {
+    "ID": 432,
+    "Text": "captuer point B!"
+  },
+  {
+    "ID": 433,
+    "Text": "Escort the payload!"
+  },
+  {
+    "ID": 434,
+    "Text": "Hold this position!"
+  },
+  {
+    "ID": 435,
+    "Text": "Multiple hostiles at shrt!"
+  },
+  {
+    "ID": 436,
+    "Text": "Guard site B!!"
+  },
+  {
+    "ID": 437,
+    "Text": "We captured the point."
+  },
+  {
+    "ID": 438,
+    "Text": "We took the tunnel!"
+  },
+  {
+    "ID": 439,
+    "Text": "Defend the bridge."
+  },
+  {
+    "ID": 440,
+    "Text": "It's-a m, Mario!!"
+  },
+  {
+    "ID": 441,
+    "Text": "Capture the objective."
+  },
+  {
+    "ID": 442,
+    "Text": "Reloading!"
+  },
+  {
+    "ID": 443,
+    "Text": "Got some rare things on sale, stranger!!"
+  },
+  {
+    "ID": 444,
+    "Text": "Flank east!!"
+  },
+  {
+    "ID": 445,
+    "Text": "Push nrth!"
+  },
+  {
+    "ID": 446,
+    "Text": "Hostile at the base!!"
+  },
+  {
+    "ID": 447,
+    "Text": "Hold short."
+  },
+  {
+    "ID": 448,
+    "Text": "We took the alley."
+  },
+  {
+    "ID": 449,
+    "Text": "Got some rare things on sale, stranger."
+  },
+  {
+    "ID": 450,
+    "Text": "captuer point A!!"
+  },
+  {
+    "ID": 451,
+    "Text": "Fall back west."
+  },
+  {
+    "ID": 452,
+    "Text": "Mind your step."
+  },
+  {
+    "ID": 453,
+    "Text": "Hold the site!!"
+  },
+  {
+    "ID": 454,
+    "Text": "Sniper to the rear!"
+  },
+  {
+    "ID": 455,
+    "Text": "We took teh base."
+  },
+  {
+    "ID": 456,
+    "Text": "Hold C."
+  },
+  {
+    "ID": 457,
+    "Text": "Hostile at the bridge!!"
+  },
+  {
+    "ID": 458,
+    "Text": "We lost the alley!"
+  },
+  {
+    "ID": 459,
+    "Text": "Mnster kill!!"
+  },
+  {
+    "ID": 460,
+    "Text": "snipr to teh right."
+  },
+  {
+    "ID": 461,
+    "Text": "Hold the tunnel!!"
+  },
+  {
+    "ID": 462,
+    "Text": "Capture room B!"
+  },
+  {
+    "ID": 463,
+    "Text": "We lost the tunnel!"
+  },
+  {
+    "ID": 464,
+    "Text": "snipr at teh courtyard."
+  },
+  {
+    "ID": 465,
+    "Text": "Watch teh skies, traveler!"
+  },
+  {
+    "ID": 466,
+    "Text": "Sniper at B."
+  },
+  {
+    "ID": 467,
+    "Text": "Capture the objective!!"
+  },
+  {
+    "ID": 468,
+    "Text": "Defend the courtyard!"
+  },
+  {
+    "ID": 469,
+    "Text": "Multiple hostiles!!"
+  },
+  {
+    "ID": 470,
+    "Text": "hostl at short!!"
+  },
+  {
+    "ID": 471,
+    "Text": "Sniper at the roof."
+  },
+  {
+    "ID": 472,
+    "Text": "Need a medic."
+  },
+  {
+    "ID": 473,
+    "Text": "Retake tower A!!"
+  },
+  {
+    "ID": 474,
+    "Text": "Secure gate B."
+  },
+  {
+    "ID": 475,
+    "Text": "We lost lng!"
+  },
+  {
+    "ID": 476,
+    "Text": "Sniper to the south!"
+  },
+  {
+    "ID": 477,
+    "Text": "Guard the gate."
+  },
+  {
+    "ID": 478,
+    "Text": "Secure the point!"
+  },
+  {
+    "ID": 479,
+    "Text": "Sniper at the point."
+  },
+  {
+    "ID": 480,
+    "Text": "A mn chooses; a slave obeys."
+  },
+  {
+    "ID": 481,
+    "Text": "Secure A!"
+  },
+  {
+    "ID": 482,
+    "Text": "Fire in the hole."
+  },
+  {
+    "ID": 483,
+    "Text": "Hostile at the tower!"
+  },
+  {
+    "ID": 484,
+    "Text": "Multiple hostiles at the tower!!"
+  },
+  {
+    "ID": 485,
+    "Text": "defaet."
+  },
+  {
+    "ID": 486,
+    "Text": "Stop! You violated the law!!"
+  },
+  {
+    "ID": 487,
+    "Text": "Secure courtyard B!"
+  },
+  {
+    "ID": 488,
+    "Text": "We took the hill!!"
+  },
+  {
+    "ID": 489,
+    "Text": "Hold position!!"
+  },
+  {
+    "ID": 490,
+    "Text": "Retake teh room!!"
+  },
+  {
+    "ID": 491,
+    "Text": "Hold spawn!!"
+  },
+  {
+    "ID": 492,
+    "Text": "Multiple hostiles at C."
+  },
+  {
+    "ID": 493,
+    "Text": "Hold the room!"
+  },
+  {
+    "ID": 494,
+    "Text": "Sniper to the west."
+  },
+  {
+    "ID": 495,
+    "Text": "Hold objecive B!"
+  },
+  {
+    "ID": 496,
+    "Text": "Defend tower A."
+  },
+  {
+    "ID": 497,
+    "Text": "Sniper to the south!!"
+  },
+  {
+    "ID": 498,
+    "Text": "Multiple hostiles at the gate!"
+  },
+  {
+    "ID": 499,
+    "Text": "Sniper on mid!!"
+  },
+  {
+    "ID": 500,
+    "Text": "enemey at teh site!!"
+  },
+  {
+    "ID": 501,
+    "Text": "Hold position."
+  },
+  {
+    "ID": 502,
+    "Text": "Multiple hostiles at B!"
+  },
+  {
+    "ID": 503,
+    "Text": "A hero need not speak!"
+  },
+  {
+    "ID": 504,
+    "Text": "Hold room B."
+  },
+  {
+    "ID": 505,
+    "Text": "Hld courtyard B!"
+  },
+  {
+    "ID": 506,
+    "Text": "Secure the area!!"
+  },
+  {
+    "ID": 507,
+    "Text": "Secure the bridge."
+  },
+  {
+    "ID": 508,
+    "Text": "Hold the payload!"
+  },
+  {
+    "ID": 509,
+    "Text": "Push south!!"
+  },
+  {
+    "ID": 510,
+    "Text": "We lst C!!"
+  },
+  {
+    "ID": 511,
+    "Text": "Objection!"
+  },
+  {
+    "ID": 512,
+    "Text": "Sniper on the alley."
+  },
+  {
+    "ID": 513,
+    "Text": "Retake tower A!"
+  },
+  {
+    "ID": 514,
+    "Text": "Requiescat in pace!"
+  },
+  {
+    "ID": 515,
+    "Text": "enemey at teh payload!!"
+  },
+  {
+    "ID": 516,
+    "Text": "Defend gate A."
+  },
+  {
+    "ID": 517,
+    "Text": "Hold brdge B!"
+  },
+  {
+    "ID": 518,
+    "Text": "Hold tower B!!"
+  },
+  {
+    "ID": 519,
+    "Text": "Sniper to the east."
+  },
+  {
+    "ID": 520,
+    "Text": "snipr at teh hill."
+  },
+  {
+    "ID": 521,
+    "Text": "Hold the alley!"
+  },
+  {
+    "ID": 522,
+    "Text": "Taking fire."
+  },
+  {
+    "ID": 523,
+    "Text": "War. War has changed."
+  },
+  {
+    "ID": 524,
+    "Text": "Enemies to the west!"
+  },
+  {
+    "ID": 525,
+    "Text": "snipr to teh left!!"
+  },
+  {
+    "ID": 526,
+    "Text": "Capture tower A."
+  },
+  {
+    "ID": 527,
+    "Text": "We need more time."
+  },
+  {
+    "ID": 528,
+    "Text": "The right man in the wrong place can make all the difference!"
+  },
+  {
+    "ID": 529,
+    "Text": "Defend B."
+  },
+  {
+    "ID": 530,
+    "Text": "Push ast."
+  },
+  {
+    "ID": 531,
+    "Text": "Multiple hostiles at spawn."
+  },
+  {
+    "ID": 532,
+    "Text": "Fall back."
+  },
+  {
+    "ID": 533,
+    "Text": "Justice rains from above!!"
+  },
+  {
+    "ID": 534,
+    "Text": "Retake room B."
+  },
+  {
+    "ID": 535,
+    "Text": "secuer mid!"
+  },
+  {
+    "ID": 536,
+    "Text": "Guard room A!!"
+  },
+  {
+    "ID": 537,
+    "Text": "Defend C!!"
+  },
+  {
+    "ID": 538,
+    "Text": "Hold the site!"
+  },
+  {
+    "ID": 539,
+    "Text": "We took the payload."
+  },
+  {
+    "ID": 540,
+    "Text": "All yur base are belong to us."
+  },
+  {
+    "ID": 541,
+    "Text": "On me."
+  },
+  {
+    "ID": 542,
+    "Text": "I should go!"
+  },
+  {
+    "ID": 543,
+    "Text": "Multiple hostiles at the site."
+  },
+  {
+    "ID": 544,
+    "Text": "Secure bridge B."
+  },
+  {
+    "ID": 545,
+    "Text": "bjection!!"
+  },
+  {
+    "ID": 546,
+    "Text": "Clear the room!"
+  },
+  {
+    "ID": 547,
+    "Text": "Kept you waiting, huh?!"
+  },
+  {
+    "ID": 548,
+    "Text": "We lost the jungle."
+  },
+  {
+    "ID": 549,
+    "Text": "We lost shrt."
+  },
+  {
+    "ID": 550,
+    "Text": "Defnd mid!"
+  },
+  {
+    "ID": 551,
+    "Text": "Move out!!"
+  },
+  {
+    "ID": 552,
+    "Text": "Retake bridge B!"
+  },
+  {
+    "ID": 553,
+    "Text": "Hostile at the alley!"
+  },
+  {
+    "ID": 554,
+    "Text": "Guard the room."
+  },
+  {
+    "ID": 555,
+    "Text": "Guard courtyrd A!!"
+  },
+  {
+    "ID": 556,
+    "Text": "You spoony bard!"
+  },
+  {
+    "ID": 557,
+    "Text": "Secure objective A."
+  },
+  {
+    "ID": 558,
+    "Text": "secuer C!!"
+  },
+  {
+    "ID": 559,
+    "Text": "We lost the hill!"
+  },
+  {
+    "ID": 560,
+    "Text": "Multiple hostiles at teh jungle!!"
+  },
+  {
+    "ID": 561,
+    "Text": "War. War never changes!"
+  },
+  {
+    "ID": 562,
+    "Text": "Guard alley B."
+  },
+  {
+    "ID": 563,
+    "Text": "Contest the point!"
+  },
+  {
+    "ID": 564,
+    "Text": "Move along!"
+  },
+  {
+    "ID": 565,
+    "Text": "Retke pont B!"
+  },
+  {
+    "ID": 566,
+    "Text": "Time is running out!!"
+  },
+  {
+    "ID": 567,
+    "Text": "Welcome to the circus of value!!"
+  },
+  {
+    "ID": 568,
+    "Text": "Hold alley A!"
+  },
+  {
+    "ID": 569,
+    "Text": "Hold point A!!"
+  },
+  {
+    "ID": 570,
+    "Text": "enemey at spawn."
+  },
+  {
+    "ID": 571,
+    "Text": "Retake alley A!!"
+  },
+  {
+    "ID": 572,
+    "Text": "I'm hit!!"
+  },
+  {
+    "ID": 573,
+    "Text": "On me!"
+  },
+  {
+    "ID": 574,
+    "Text": "Good men mean well. We just dont always do well."
+  },
+  {
+    "ID": 575,
+    "Text": "Hld site A!!"
+  },
+  {
+    "ID": 576,
+    "Text": "Multiple hostiles at C!"
+  },
+  {
+    "ID": 577,
+    "Text": "Hostile at the point!"
+  },
+  {
+    "ID": 578,
+    "Text": "On me!!"
+  },
+  {
+    "ID": 579,
+    "Text": "Guard the courtyard!"
+  },
+  {
+    "ID": 580,
+    "Text": "snipr at C!!"
+  },
+  {
+    "ID": 581,
+    "Text": "Multiple hostiles at the alley!!"
+  },
+  {
+    "ID": 582,
+    "Text": "We took short!!"
+  },
+  {
+    "ID": 583,
+    "Text": "Hey, you. You're finally awake!"
+  },
+  {
+    "ID": 584,
+    "Text": "Sniper at the site!!"
+  },
+  {
+    "ID": 585,
+    "Text": "We took teh courtyard."
+  },
+  {
+    "ID": 586,
+    "Text": "Defend bridge B!"
+  },
+  {
+    "ID": 587,
+    "Text": "I can teach you a thing or two!"
+  },
+  {
+    "ID": 588,
+    "Text": "State your business."
+  },
+  {
+    "ID": 589,
+    "Text": "Guard objective A!"
+  },
+  {
+    "ID": 590,
+    "Text": "Retake teh room!"
+  },
+  {
+    "ID": 591,
+    "Text": "Defuse teh bomm!!"
+  },
+  {
+    "ID": 592,
+    "Text": "I should go."
+  },
+  {
+    "ID": 593,
+    "Text": "Defend the tower!!"
+  },
+  {
+    "ID": 594,
+    "Text": "Multiple hostiles at the courtyard."
+  },
+  {
+    "ID": 595,
+    "Text": "Hold teh hill."
+  },
+  {
+    "ID": 596,
+    "Text": "We lost the alley!!"
+  },
+  {
+    "ID": 597,
+    "Text": "It's-a me, Mario."
+  },
+  {
+    "ID": 598,
+    "Text": "Kept you waiting, huh?"
+  },
+  {
+    "ID": 599,
+    "Text": "Guard the site."
+  },
+  {
+    "ID": 600,
+    "Text": "Guard pont B!!"
+  },
+  {
+    "ID": 601,
+    "Text": "Hold the bridge!"
+  },
+  {
+    "ID": 602,
+    "Text": "Defend the river!!"
+  },
+  {
+    "ID": 603,
+    "Text": "Enemies to teh east!!"
+  },
+  {
+    "ID": 604,
+    "Text": "Godlik!!"
+  },
+  {
+    "ID": 605,
+    "Text": "secuer room B!"
+  },
+  {
+    "ID": 606,
+    "Text": "Hostile at the jungle!"
+  },
+  {
+    "ID": 607,
+    "Text": "We lost the gate."
+  },
+  {
+    "ID": 608,
+    "Text": "Defend the point!"
+  },
+  {
+    "ID": 609,
+    "Text": "Endure and survive!"
+  },
+  {
+    "ID": 610,
+    "Text": "enemey at teh jungle!"
+  },
+  {
+    "ID": 611,
+    "Text": "We lost mid."
+  },
+  {
+    "ID": 612,
+    "Text": "Retake site B."
+  },
+  {
+    "ID": 613,
+    "Text": "Here we go!!"
+  },
+  {
+    "ID": 614,
+    "Text": "Capture the point."
+  },
+  {
+    "ID": 615,
+    "Text": "This is my favorite store on teh Citadel."
+  },
+  {
+    "ID": 616,
+    "Text": "secuer teh hill!"
+  },
+  {
+    "ID": 617,
+    "Text": "Secure courtyard A!"
+  },
+  {
+    "ID": 618,
+    "Text": "Saf travels!"
+  },
+  {
+    "ID": 619,
+    "Text": "Hostile at spawn!!"
+  },
+  {
+    "ID": 620,
+    "Text": "Dfend alley B!"
+  },
+  {
+    "ID": 621,
+    "Text": "Hostile at the courtyard."
+  },
+  {
+    "ID": 622,
+    "Text": "Secure the tunnel!!"
+  },
+  {
+    "ID": 623,
+    "Text": "We lost the river!!"
+  },
+  {
+    "ID": 624,
+    "Text": "Flank right."
+  },
+  {
+    "ID": 625,
+    "Text": "Flank nrth!!"
+  },
+  {
+    "ID": 626,
+    "Text": "The night is dark and full of terrors!"
+  },
+  {
+    "ID": 627,
+    "Text": "Heroes never die!"
+  },
+  {
+    "ID": 628,
+    "Text": "Guard courtyard B!"
+  },
+  {
+    "ID": 629,
+    "Text": "Flank south!"
+  },
+  {
+    "ID": 630,
+    "Text": "captuer site B!!"
+  },
+  {
+    "ID": 631,
+    "Text": "Defend spawn!!"
+  },
+  {
+    "ID": 632,
+    "Text": "Multiple hostiles at the base!"
+  },
+  {
+    "ID": 633,
+    "Text": "Rp and tear, until it is done."
+  },
+  {
+    "ID": 634,
+    "Text": "Retake the courtyard."
+  },
+  {
+    "ID": 635,
+    "Text": "Retake sit A."
+  },
+  {
+    "ID": 636,
+    "Text": "Hold long."
+  },
+  {
+    "ID": 637,
+    "Text": "Retake point B."
+  },
+  {
+    "ID": 638,
+    "Text": "Capture alley B!"
+  },
+  {
+    "ID": 639,
+    "Text": "We lost the bridge!"
+  },
+  {
+    "ID": 640,
+    "Text": "No lllygagging!"
+  },
+  {
+    "ID": 641,
+    "Text": "Secure room B!!"
+  },
+  {
+    "ID": 642,
+    "Text": "Hold courtyard B."
+  },
+  {
+    "ID": 643,
+    "Text": "Smoke ot!"
+  },
+  {
+    "ID": 644,
+    "Text": "Sniper at the alley!"
+  },
+  {
+    "ID": 645,
+    "Text": "Watch teh windows!!"
+  },
+  {
+    "ID": 646,
+    "Text": "Enemy at the tower."
+  },
+  {
+    "ID": 647,
+    "Text": "Secure the gate."
+  },
+  {
+    "ID": 648,
+    "Text": "I used to be an adventurer like you, then I took an arrow in the knee."
+  },
+  {
+    "ID": 649,
+    "Text": "Finish the fight!"
+  },
+  {
+    "ID": 650,
+    "Text": "Multiple hostles at teh point!"
+  },
+  {
+    "ID": 651,
+    "Text": "Multiple hostiles at the bridge!"
+  },
+  {
+    "ID": 652,
+    "Text": "We took long!!"
+  },
+  {
+    "ID": 653,
+    "Text": "Headshot."
+  },
+  {
+    "ID": 654,
+    "Text": "vicotry."
+  },
+  {
+    "ID": 655,
+    "Text": "hostal neutralized."
+  },
+  {
+    "ID": 656,
+    "Text": "Hey! Listen!!"
+  },
+  {
+    "ID": 657,
+    "Text": "Monster kill."
+  },
+  {
+    "ID": 658,
+    "Text": "Hold room A!"
+  },
+  {
+    "ID": 659,
+    "Text": "Defend the gate!"
+  },
+  {
+    "ID": 660,
+    "Text": "Retake teh bridge!!"
+  },
+  {
+    "ID": 661,
+    "Text": "We lost spawn."
+  },
+  {
+    "ID": 662,
+    "Text": "Endure and survive."
+  },
+  {
+    "ID": 663,
+    "Text": "Go, go, go!"
+  },
+  {
+    "ID": 664,
+    "Text": "War. War never changes, kid."
+  },
+  {
+    "ID": 665,
+    "Text": "cptuer courtyard A!"
+  },
+  {
+    "ID": 666,
+    "Text": "Prepare for unforeseen consequences!"
+  },
+  {
+    "ID": 667,
+    "Text": "Enemy at the jungle!!"
+  },
+  {
+    "ID": 668,
+    "Text": "Hold tower A."
+  },
+  {
+    "ID": 669,
+    "Text": "Hostile at B!!"
+  },
+  {
+    "ID": 670,
+    "Text": "Thank yo!"
+  },
+  {
+    "ID": 671,
+    "Text": "Flank left!!"
+  },
+  {
+    "ID": 672,
+    "Text": "We lost the base!"
+  },
+  {
+    "ID": 673,
+    "Text": "Defend courtyard B!!"
+  },
+  {
+    "ID": 674,
+    "Text": "Reloading, cover me!"
+  },
+  {
+    "ID": 675,
+    "Text": "Guard courtyrd B!!"
+  },
+  {
+    "ID": 676,
+    "Text": "We lost long!!"
+  },
+  {
+    "ID": 677,
+    "Text": "Hold teh alley."
+  },
+  {
+    "ID": 678,
+    "Text": "Secure short!!"
+  },
+  {
+    "ID": 679,
+    "Text": "Capture bridge B!!"
+  },
+  {
+    "ID": 680,
+    "Text": "secuer alley B!!"
+  },
+  {
+    "ID": 681,
+    "Text": "Hold objective B!!"
+  },
+  {
+    "ID": 682,
+    "Text": "Secure the tower!"
+  },
+  {
+    "ID": 683,
+    "Text": "We do what we must because we can!"
+  },
+  {
+    "ID": 684,
+    "Text": "Stop right there, criminal scum."
+  },
+  {
+    "ID": 685,
+    "Text": "secuer teh bridge!"
+  },
+  {
+    "ID": 686,
+    "Text": "Hold teh objecive."
+  },
+  {
+    "ID": 687,
+    "Text": "Stay vigilant!"
+  },
+  {
+    "ID": 688,
+    "Text": "Sudden death!"
+  },
+  {
+    "ID": 689,
+    "Text": "Guard bridge B!!"
+  },
+  {
+    "ID": 690,
+    "Text": "We lost spwn!!"
+  },
+  {
+    "ID": 691,
+    "Text": "Retake point A."
+  },
+  {
+    "ID": 692,
+    "Text": "Defuse teh bomm."
+  },
+  {
+    "ID": 693,
+    "Text": "Sniper at the tunnel!"
+  },
+  {
+    "ID": 694,
+    "Text": "Enemy at the courtyard!!"
+  },
+  {
+    "ID": 695,
+    "Text": "Defend teh base!"
+  },
+  {
+    "ID": 696,
+    "Text": "Guard alley B!"
+  },
+  {
+    "ID": 697,
+    "Text": "We need more time!!"
+  },
+  {
+    "ID": 698,
+    "Text": "Enemy at the jungle."
+  },
+  {
+    "ID": 699,
+    "Text": "Incoming."
+  },
+  {
+    "ID": 700,
+    "Text": "snipr on A!!"
+  },
+  {
+    "ID": 701,
+    "Text": "Enemies to the front!!"
+  },
+  {
+    "ID": 702,
+    "Text": "I used to be an adventurer like you, then I took an arrow in the knee!"
+  },
+  {
+    "ID": 703,
+    "Text": "Multiple hostiles at the alley."
+  },
+  {
+    "ID": 704,
+    "Text": "Secure the site."
+  },
+  {
+    "ID": 705,
+    "Text": "Dfend tower A!"
+  },
+  {
+    "ID": 706,
+    "Text": "Capture the room!"
+  },
+  {
+    "ID": 707,
+    "Text": "War. War never changes, kid!"
+  },
+  {
+    "ID": 708,
+    "Text": "Take point!!"
+  },
+  {
+    "ID": 709,
+    "Text": "I need a weapon."
+  },
+  {
+    "ID": 710,
+    "Text": "We lost teh tunnel!!"
+  },
+  {
+    "ID": 711,
+    "Text": "Capture room A!"
+  },
+  {
+    "ID": 712,
+    "Text": "Enemy at the tower!"
+  },
+  {
+    "ID": 713,
+    "Text": "Secure the hill!!"
+  },
+  {
+    "ID": 714,
+    "Text": "Hold teh river!"
+  },
+  {
+    "ID": 715,
+    "Text": "captuer teh bridge."
+  },
+  {
+    "ID": 716,
+    "Text": "Sniper on B."
+  },
+  {
+    "ID": 717,
+    "Text": "Hold the river."
+  },
+  {
+    "ID": 718,
+    "Text": "captuer objecive A!"
+  },
+  {
+    "ID": 719,
+    "Text": "I'm hit!"
+  },
+  {
+    "ID": 720,
+    "Text": "captuer courtyard A."
+  },
+  {
+    "ID": 721,
+    "Text": "reloed, covre me!!"
+  },
+  {
+    "ID": 722,
+    "Text": "Sniper at long!!"
+  },
+  {
+    "ID": 723,
+    "Text": "Plant the bomb!!"
+  },
+  {
+    "ID": 724,
+    "Text": "Hold the alley!!"
+  },
+  {
+    "ID": 725,
+    "Text": "Stay ut of my way."
+  },
+  {
+    "ID": 726,
+    "Text": "Rampage!"
+  },
+  {
+    "ID": 727,
+    "Text": "Contact right."
+  },
+  {
+    "ID": 728,
+    "Text": "Secure the courtyard!!"
+  },
+  {
+    "ID": 729,
+    "Text": "Hold tower B!"
+  },
+  {
+    "ID": 730,
+    "Text": "snipr at teh roof!!"
+  },
+  {
+    "ID": 731,
+    "Text": "Plant the bomb!"
+  },
+  {
+    "ID": 732,
+    "Text": "Suppressing fire!"
+  },
+  {
+    "ID": 733,
+    "Text": "We took spwn."
+  },
+  {
+    "ID": 734,
+    "Text": "Secure point B!!"
+  },
+  {
+    "ID": 735,
+    "Text": "teh road is long and winding!"
+  },
+  {
+    "ID": 736,
+    "Text": "Justice rains from above!"
+  },
+  {
+    "ID": 737,
+    "Text": "Fall back front."
+  },
+  {
+    "ID": 738,
+    "Text": "Defend gate A!"
+  },
+  {
+    "ID": 739,
+    "Text": "Hold room B!"
+  },
+  {
+    "ID": 740,
+    "Text": "Hold rom B!!"
+  },
+  {
+    "ID": 741,
+    "Text": "Retake tower A."
+  },
+  {
+    "ID": 742,
+    "Text": "We took the point!"
+  },
+  {
+    "ID": 743,
+    "Text": "Multiple hostiles at A!!"
+  },
+  {
+    "ID": 744,
+    "Text": "Regroup!!"
+  },
+  {
+    "ID": 745,
+    "Text": "snipr at teh courtyard!"
+  },
+  {
+    "ID": 746,
+    "Text": "Secure the tower."
+  },
+  {
+    "ID": 747,
+    "Text": "snipr."
+  },
+  {
+    "ID": 748,
+    "Text": "We took the alley!!"
+  },
+  {
+    "ID": 749,
+    "Text": "Capture bridge B!"
+  },
+  {
+    "ID": 750,
+    "Text": "enemey at short!"
+  },
+  {
+    "ID": 751,
+    "Text": "Overtime!"
+  },
+  {
+    "ID": 752,
+    "Text": "Hostile at A."
+  },
+  {
+    "ID": 753,
+    "Text": "Fall back rear!"
+  },
+  {
+    "ID": 754,
+    "Text": "First blod."
+  },
+  {
+    "ID": 755,
+    "Text": "snipr on A!"
+  },
+  {
+    "ID": 756,
+    "Text": "Defend short."
+  },
+  {
+    "ID": 757,
+    "Text": "Capture the objective!"
+  },
+  {
+    "ID": 758,
+    "Text": "Multiple hostiles at teh river."
+  },
+  {
+    "ID": 759,
+    "Text": "secuer courtyard B!!"
+  },
+  {
+    "ID": 760,
+    "Text": "secuer C."
+  },
+  {
+    "ID": 761,
+    "Text": "Defend the room."
+  },
+  {
+    "ID": 762,
+    "Text": "Secure the river!!"
+  },
+  {
+    "ID": 763,
+    "Text": "Hostile at the alley!!"
+  },
+  {
+    "ID": 764,
+    "Text": "Keep your hands to yourself!"
+  },
+  {
+    "ID": 765,
+    "Text": "enemey at B!!"
+  },
+  {
+    "ID": 766,
+    "Text": "Hostile at long!"
+  },
+  {
+    "ID": 767,
+    "Text": "Sniper at short."
+  },
+  {
+    "ID": 768,
+    "Text": "Contact north."
+  },
+  {
+    "ID": 769,
+    "Text": "Hold bridge A!!"
+  },
+  {
+    "ID": 770,
+    "Text": "captuer objecive A!!"
+  },
+  {
+    "ID": 771,
+    "Text": "Enemy at the site!"
+  },
+  {
+    "ID": 772,
+    "Text": "Hail to the king, baby!"
+  },
+  {
+    "ID": 773,
+    "Text": "Multiple hostiles at the payload."
+  },
+  {
+    "ID": 774,
+    "Text": "Hold the tunnel!"
+  },
+  {
+    "ID": 775,
+    "Text": "Fall back lft!!"
+  },
+  {
+    "ID": 776,
+    "Text": "Secure site B!!"
+  },
+  {
+    "ID": 777,
+    "Text": "Guard teh courtyard."
+  },
+  {
+    "ID": 778,
+    "Text": "Ultra kill."
+  },
+  {
+    "ID": 779,
+    "Text": "Enemy at the point!"
+  },
+  {
+    "ID": 780,
+    "Text": "By teh gods!!"
+  },
+  {
+    "ID": 781,
+    "Text": "Prepare for nforeseen consequences."
+  },
+  {
+    "ID": 782,
+    "Text": "Retake the objective!!"
+  },
+  {
+    "ID": 783,
+    "Text": "Check your corners."
+  },
+  {
+    "ID": 784,
+    "Text": "Go for the eyes, Boo!"
+  },
+  {
+    "ID": 785,
+    "Text": "Eyes on teh prize!"
+  },
+  {
+    "ID": 786,
+    "Text": "Hold the hill!"
+  },
+  {
+    "ID": 787,
+    "Text": "Guard bridge A."
+  },
+  {
+    "ID": 788,
+    "Text": "Take point!"
+  },
+  {
+    "ID": 789,
+    "Text": "Retake courtyard A!"
+  },
+  {
+    "ID": 790,
+    "Text": "snipr at teh tower!!"
+  },
+  {
+    "ID": 791,
+    "Text": "Retke room A."
+  },
+  {
+    "ID": 792,
+    "Text": "Hostile neutralized!"
+  },
+  {
+    "ID": 793,
+    "Text": "Secure gate B!!"
+  },
+  {
+    "ID": 794,
+    "Text": "Hold the river!!"
+  },
+  {
+    "ID": 795,
+    "Text": "Duble kill!!"
+  },
+  {
+    "ID": 796,
+    "Text": "Hold site B!!"
+  },
+  {
+    "ID": 797,
+    "Text": "Retake site A!!"
+  },
+  {
+    "ID": 798,
+    "Text": "Guard point B!"
+  },
+  {
+    "ID": 799,
+    "Text": "Sniper at the hill!!"
+  },
+  {
+    "ID": 800,
+    "Text": "Ned backup."
+  },
+  {
+    "ID": 801,
+    "Text": "Hostile at the tunnel!"
+  },
+  {
+    "ID": 802,
+    "Text": "Legendary!"
+  },
+  {
+    "ID": 803,
+    "Text": "Dominating."
+  },
+  {
+    "ID": 804,
+    "Text": "Secure the objective!!"
+  },
+  {
+    "ID": 805,
+    "Text": "Defend teh site."
+  },
+  {
+    "ID": 806,
+    "Text": "We took the jungle."
+  },
+  {
+    "ID": 807,
+    "Text": "Weapons free."
+  },
+  {
+    "ID": 808,
+    "Text": "Grenade out."
+  },
+  {
+    "ID": 809,
+    "Text": "Defend the site!"
+  },
+  {
+    "ID": 810,
+    "Text": "snipr on teh roof!!"
+  },
+  {
+    "ID": 811,
+    "Text": "Snake? Snake! Snaaaaake."
+  },
+  {
+    "ID": 812,
+    "Text": "Hold short!!"
+  },
+  {
+    "ID": 813,
+    "Text": "Need a medic!"
+  },
+  {
+    "ID": 814,
+    "Text": "Weapons free!"
+  },
+  {
+    "ID": 815,
+    "Text": "Need a medc!!"
+  },
+  {
+    "ID": 816,
+    "Text": "Need backup!"
+  },
+  {
+    "ID": 817,
+    "Text": "Guard site A."
+  },
+  {
+    "ID": 818,
+    "Text": "We took the gate!!"
+  },
+  {
+    "ID": 819,
+    "Text": "Multiple hostiles at the jungle."
+  },
+  {
+    "ID": 820,
+    "Text": "No gods or kings. Only mn!"
+  },
+  {
+    "ID": 821,
+    "Text": "Watch the rooftops!!"
+  },
+  {
+    "ID": 822,
+    "Text": "Enemy at the tunnel."
+  },
+  {
+    "ID": 823,
+    "Text": "Defuse the bomb!"
+  },
+  {
+    "ID": 824,
+    "Text": "Enemy at the payload."
+  },
+  {
+    "ID": 825,
+    "Text": "Enemies to th lft!"
+  },
+  {
+    "ID": 826,
+    "Text": "Hold point ."
+  },
+  {
+    "ID": 827,
+    "Text": "Hostile at the bridge!"
+  },
+  {
+    "ID": 828,
+    "Text": "Enemies to teh east."
+  },
+  {
+    "ID": 829,
+    "Text": "We took short."
+  },
+  {
+    "ID": 830,
+    "Text": "Breach and cler."
+  },
+  {
+    "ID": 831,
+    "Text": "Guard the room!!"
+  },
+  {
+    "ID": 832,
+    "Text": "Defend room A!"
+  },
+  {
+    "ID": 833,
+    "Text": "Capture the site!!"
+  },
+  {
+    "ID": 834,
+    "Text": "Target down."
+  },
+  {
+    "ID": 835,
+    "Text": "secuer teh site!"
+  },
+  {
+    "ID": 836,
+    "Text": "Sniper at A!!"
+  },
+  {
+    "ID": 837,
+    "Text": "Hold B."
+  },
+  {
+    "ID": 838,
+    "Text": "Defend the room!"
+  },
+  {
+    "ID": 839,
+    "Text": "Killing spree."
+  },
+  {
+    "ID": 840,
+    "Text": "Stop rihgt there, criminal scum!!"
+  },
+  {
+    "ID": 841,
+    "Text": "Hold the payload."
+  },
+  {
+    "ID": 842,
+    "Text": "Guard room B!!"
+  },
+  {
+    "ID": 843,
+    "Text": "Greetings, traveler."
+  },
+  {
+    "ID": 844,
+    "Text": "Capture alley A!"
+  },
+  {
+    "ID": 845,
+    "Text": "captuer tower B!"
+  },
+  {
+    "ID": 846,
+    "Text": "Secure the room!!"
+  },
+  {
+    "ID": 847,
+    "Text": "Defend the gate!!"
+  },
+  {
+    "ID": 848,
+    "Text": "Multiple hostiles!"
+  },
+  {
+    "ID": 849,
+    "Text": "hostal at short."
+  },
+  {
+    "ID": 850,
+    "Text": "hostal at teh tunnel."
+  },
+  {
+    "ID": 851,
+    "Text": "War. War has changed!"
+  },
+  {
+    "ID": 852,
+    "Text": "Hold the tunnel."
+  },
+  {
+    "ID": 853,
+    "Text": "Hold gate B."
+  },
+  {
+    "ID": 854,
+    "Text": "Move ot!"
+  },
+  {
+    "ID": 855,
+    "Text": "Rund lost."
+  },
+  {
+    "ID": 856,
+    "Text": "Secure the point!!"
+  },
+  {
+    "ID": 857,
+    "Text": "Retake gate B!"
+  },
+  {
+    "ID": 858,
+    "Text": "Enemy at the river!"
+  },
+  {
+    "ID": 859,
+    "Text": "Retake room B!!"
+  },
+  {
+    "ID": 860,
+    "Text": "You require more Vespne Gas!"
+  },
+  {
+    "ID": 861,
+    "Text": "Push forward!"
+  },
+  {
+    "ID": 862,
+    "Text": "Retake bridge B!!"
+  },
+  {
+    "ID": 863,
+    "Text": "Guard alley A."
+  },
+  {
+    "ID": 864,
+    "Text": "Double kill."
+  },
+  {
+    "ID": 865,
+    "Text": "We took teh jungle!"
+  },
+  {
+    "ID": 866,
+    "Text": "The road is long and winding."
+  },
+  {
+    "ID": 867,
+    "Text": "secuer point B."
+  },
+  {
+    "ID": 868,
+    "Text": "Keep your head down."
+  },
+  {
+    "ID": 869,
+    "Text": "Defend room A."
+  },
+  {
+    "ID": 870,
+    "Text": "Snake? Snake! Snaaaake!!"
+  },
+  {
+    "ID": 871,
+    "Text": "Contact north!!"
+  },
+  {
+    "ID": 872,
+    "Text": "We lost the point!!"
+  },
+  {
+    "ID": 873,
+    "Text": "Sniper at the gate."
+  },
+  {
+    "ID": 874,
+    "Text": "Defend room A!!"
+  },
+  {
+    "ID": 875,
+    "Text": "secer room B."
+  },
+  {
+    "ID": 876,
+    "Text": "Retake courtyard B."
+  },
+  {
+    "ID": 877,
+    "Text": "We lost the courtyard!!"
+  },
+  {
+    "ID": 878,
+    "Text": "Hold objective A!!"
+  },
+  {
+    "ID": 879,
+    "Text": "Guard tower A!"
+  },
+  {
+    "ID": 880,
+    "Text": "You have died f dysentery!"
+  },
+  {
+    "ID": 881,
+    "Text": "Enemies to the north!"
+  },
+  {
+    "ID": 882,
+    "Text": "snipr at teh roof!"
+  },
+  {
+    "ID": 883,
+    "Text": "Stay awhile and listen!"
+  },
+  {
+    "ID": 884,
+    "Text": "Secure the courtyard!"
+  },
+  {
+    "ID": 885,
+    "Text": "Defend teh jungle!!"
+  },
+  {
+    "ID": 886,
+    "Text": "Escort the payload."
+  },
+  {
+    "ID": 887,
+    "Text": "Defend objecive A!"
+  },
+  {
+    "ID": 888,
+    "Text": "Enemy at B."
+  },
+  {
+    "ID": 889,
+    "Text": "We took B."
+  },
+  {
+    "ID": 890,
+    "Text": "Rtake ste B!"
+  },
+  {
+    "ID": 891,
+    "Text": "Secure the tunnel!"
+  },
+  {
+    "ID": 892,
+    "Text": "Enemies to the east!"
+  },
+  {
+    "ID": 893,
+    "Text": "Capture objective B."
+  },
+  {
+    "ID": 894,
+    "Text": "Capture room A."
+  },
+  {
+    "ID": 895,
+    "Text": "hostal at mid!"
+  },
+  {
+    "ID": 896,
+    "Text": "Enemies to the south!!"
+  },
+  {
+    "ID": 897,
+    "Text": "Secure A."
+  },
+  {
+    "ID": 898,
+    "Text": "Hold the jungle!"
+  },
+  {
+    "ID": 899,
+    "Text": "Hostile at the base."
+  },
+  {
+    "ID": 900,
+    "Text": "Changng mag."
+  },
+  {
+    "ID": 901,
+    "Text": "Multiple hostiles at the tunnel!"
+  },
+  {
+    "ID": 902,
+    "Text": "Rise and shine, Mr. Freeman!"
+  },
+  {
+    "ID": 903,
+    "Text": "Enemies to the north."
+  },
+  {
+    "ID": 904,
+    "Text": "Guard gate A!"
+  },
+  {
+    "ID": 905,
+    "Text": "Trple kill!!"
+  },
+  {
+    "ID": 906,
+    "Text": "Take covre!"
+  },
+  {
+    "ID": 907,
+    "Text": "This is my favorite store on the Citadel!"
+  },
+  {
+    "ID": 908,
+    "Text": "Defend objective B."
+  },
+  {
+    "ID": 909,
+    "Text": "Capture point B."
+  },
+  {
+    "ID": 910,
+    "Text": "Multiple hostiles at teh base."
+  },
+  {
+    "ID": 911,
+    "Text": "Guard objective B!"
+  },
+  {
+    "ID": 912,
+    "Text": "Sniper at the point!"
+  },
+  {
+    "ID": 913,
+    "Text": "captuer teh alley!!"
+  },
+  {
+    "ID": 914,
+    "Text": "Flank front!"
+  },
+  {
+    "ID": 915,
+    "Text": "Gurd room B."
+  },
+  {
+    "ID": 916,
+    "Text": "Capture the gate!!"
+  },
+  {
+    "ID": 917,
+    "Text": "Hold gate A!"
+  },
+  {
+    "ID": 918,
+    "Text": "Welcome, traveler."
+  },
+  {
+    "ID": 919,
+    "Text": "Defend alley A."
+  },
+  {
+    "ID": 920,
+    "Text": "Dfend C."
+  },
+  {
+    "ID": 921,
+    "Text": "Hold alley B!!"
+  },
+  {
+    "ID": 922,
+    "Text": "Enemy at C!!"
+  },
+  {
+    "ID": 923,
+    "Text": "Hostile at the gate."
+  },
+  {
+    "ID": 924,
+    "Text": "Defend the tower."
+  },
+  {
+    "ID": 925,
+    "Text": "Contact nrth!"
+  },
+  {
+    "ID": 926,
+    "Text": "We lost the courtyard!"
+  },
+  {
+    "ID": 927,
+    "Text": "Flank south!!"
+  },
+  {
+    "ID": 928,
+    "Text": "Threat eliminated!"
+  },
+  {
+    "ID": 929,
+    "Text": "Hostile at the payload!"
+  },
+  {
+    "ID": 930,
+    "Text": "Defend teh jungle!"
+  },
+  {
+    "ID": 931,
+    "Text": "Guard the tower!!"
+  },
+  {
+    "ID": 932,
+    "Text": "On my way."
+  },
+  {
+    "ID": 933,
+    "Text": "Retake bridge A!!"
+  },
+  {
+    "ID": 934,
+    "Text": "Sniper on the roof!"
+  },
+  {
+    "ID": 935,
+    "Text": "enemey at A!"
+  },
+  {
+    "ID": 936,
+    "Text": "Hold objective A!"
+  },
+  {
+    "ID": 937,
+    "Text": "Frag out."
+  },
+  {
+    "ID": 938,
+    "Text": "Enemy at C."
+  },
+  {
+    "ID": 939,
+    "Text": "Hold bridge B!!"
+  },
+  {
+    "ID": 940,
+    "Text": "What brings yu here?!"
+  },
+  {
+    "ID": 941,
+    "Text": "Cease fire!!"
+  },
+  {
+    "ID": 942,
+    "Text": "Secure tower A."
+  },
+  {
+    "ID": 943,
+    "Text": "We lost short!"
+  },
+  {
+    "ID": 944,
+    "Text": "We took C!"
+  },
+  {
+    "ID": 945,
+    "Text": "Multiple hostiles at teh base!!"
+  },
+  {
+    "ID": 946,
+    "Text": "Defend bridge A!!"
+  },
+  {
+    "ID": 947,
+    "Text": "snipr at teh hill!"
+  },
+  {
+    "ID": 948,
+    "Text": "Defend long!"
+  },
+  {
+    "ID": 949,
+    "Text": "Hold A."
+  },
+  {
+    "ID": 950,
+    "Text": "captuer teh gate."
+  },
+  {
+    "ID": 951,
+    "Text": "Secure tower B!"
+  },
+  {
+    "ID": 952,
+    "Text": "A man chooses; a slave obeys!"
+  },
+  {
+    "ID": 953,
+    "Text": "Sniper at the alley."
+  },
+  {
+    "ID": 954,
+    "Text": "Hld site A!"
+  },
+  {
+    "ID": 955,
+    "Text": "Protect teh payload!"
+  },
+  {
+    "ID": 956,
+    "Text": "Enemies to the south!"
+  },
+  {
+    "ID": 957,
+    "Text": "Capture courtyard B!!"
+  },
+  {
+    "ID": 958,
+    "Text": "Defend the payload!"
+  },
+  {
+    "ID": 959,
+    "Text": "Enemies to the right!"
+  },
+  {
+    "ID": 960,
+    "Text": "Multiple hostiles at teh river!"
+  },
+  {
+    "ID": 961,
+    "Text": "Watch your fire."
+  },
+  {
+    "ID": 962,
+    "Text": "Capture the courtyard!!"
+  },
+  {
+    "ID": 963,
+    "Text": "Defend the payload."
+  },
+  {
+    "ID": 964,
+    "Text": "snipr at teh base."
+  },
+  {
+    "ID": 965,
+    "Text": "Defnd short!!"
+  },
+  {
+    "ID": 966,
+    "Text": "Keep your head down!"
+  },
+  {
+    "ID": 967,
+    "Text": "Sniper to the front!!"
+  },
+  {
+    "ID": 968,
+    "Text": "Secure the tower!!"
+  },
+  {
+    "ID": 969,
+    "Text": "Defend the hill."
+  },
+  {
+    "ID": 970,
+    "Text": "Hold teh base!!"
+  },
+  {
+    "ID": 971,
+    "Text": "Dominating!"
+  },
+  {
+    "ID": 972,
+    "Text": "Stop! You violated the law!"
+  },
+  {
+    "ID": 973,
+    "Text": "Secure the jungle!"
+  },
+  {
+    "ID": 974,
+    "Text": "Smoke out!!"
+  },
+  {
+    "ID": 975,
+    "Text": "Multiple hostiles at teh tunnel!!"
+  },
+  {
+    "ID": 976,
+    "Text": "Enemy at long!!"
+  },
+  {
+    "ID": 977,
+    "Text": "Secure the base."
+  },
+  {
+    "ID": 978,
+    "Text": "We took teh gate!"
+  },
+  {
+    "ID": 979,
+    "Text": "We lost the alley."
+  },
+  {
+    "ID": 980,
+    "Text": "Contact rihgt!"
+  },
+  {
+    "ID": 981,
+    "Text": "Guard courtyard B."
+  },
+  {
+    "ID": 982,
+    "Text": "Retake alley A!"
+  },
+  {
+    "ID": 983,
+    "Text": "Flank frnt."
+  },
+  {
+    "ID": 984,
+    "Text": "Push right."
+  },
+  {
+    "ID": 985,
+    "Text": "Guard teh alley."
+  },
+  {
+    "ID": 986,
+    "Text": "Multiple hostiles at teh alley!"
+  },
+  {
+    "ID": 987,
+    "Text": "We lost the courtyard."
+  },
+  {
+    "ID": 988,
+    "Text": "Go, go, go."
+  },
+  {
+    "ID": 989,
+    "Text": "Push rear!"
+  },
+  {
+    "ID": 990,
+    "Text": "captuer gat B."
+  },
+  {
+    "ID": 991,
+    "Text": "Get down."
+  },
+  {
+    "ID": 992,
+    "Text": "Hostile spotted."
+  },
+  {
+    "ID": 993,
+    "Text": "Defend the tunnel!!"
+  },
+  {
+    "ID": 994,
+    "Text": "Sniper at spawn!!"
+  },
+  {
+    "ID": 995,
+    "Text": "We took teh base!!"
+  },
+  {
+    "ID": 996,
+    "Text": "We lost A!"
+  },
+  {
+    "ID": 997,
+    "Text": "Capture alley B!!"
+  },
+  {
+    "ID": 998,
+    "Text": "We took the bridge."
+  },
+  {
+    "ID": 999,
+    "Text": "Stack up!!"
+  }
+]

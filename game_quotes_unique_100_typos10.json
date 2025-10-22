@@ -1,0 +1,402 @@
+[
+  {
+    "ID": 0,
+    "Text": "Wake up, Mr. Freeman."
+  },
+  {
+    "ID": 1,
+    "Text": "I've covered wars, you know."
+  },
+  {
+    "ID": 2,
+    "Text": "Kept you waiting, huh?"
+  },
+  {
+    "ID": 3,
+    "Text": "Here we go!"
+  },
+  {
+    "ID": 4,
+    "Text": "What are you selling?"
+  },
+  {
+    "ID": 5,
+    "Text": "I like shorts! They're comfy and easy to wear!"
+  },
+  {
+    "ID": 6,
+    "Text": "Hey, you. You're finally awake."
+  },
+  {
+    "ID": 7,
+    "Text": "Hold positon!"
+  },
+  {
+    "ID": 8,
+    "Text": "For the Alliance!"
+  },
+  {
+    "ID": 9,
+    "Text": "May your blade never dull."
+  },
+  {
+    "ID": 10,
+    "Text": "Can't let you do that, Star Fox!"
+  },
+  {
+    "ID": 11,
+    "Text": "Power overwhelming."
+  },
+  {
+    "ID": 12,
+    "Text": "Grenade out!"
+  },
+  {
+    "ID": 13,
+    "Text": "Keep your head down!"
+  },
+  {
+    "ID": 14,
+    "Text": "Medic!"
+  },
+  {
+    "ID": 15,
+    "Text": "You require more Vespene Gas."
+  },
+  {
+    "ID": 16,
+    "Text": "It's dangerous to go alone! Take this."
+  },
+  {
+    "ID": 17,
+    "Text": "Welcome to the circus of value!"
+  },
+  {
+    "ID": 18,
+    "Text": "I need healing!"
+  },
+  {
+    "ID": 19,
+    "Text": "No gods or kings. Only man."
+  },
+  {
+    "ID": 20,
+    "Text": "Hadouken!"
+  },
+  {
+    "ID": 21,
+    "Text": "You spoony bard!"
+  },
+  {
+    "ID": 22,
+    "Text": "Welcome, traveler."
+  },
+  {
+    "ID": 23,
+    "Text": "War. War never changes, kid."
+  },
+  {
+    "ID": 24,
+    "Text": "Justice rains from above!"
+  },
+  {
+    "ID": 25,
+    "Text": "The cake is a lie."
+  },
+  {
+    "ID": 26,
+    "Text": "Take cover!"
+  },
+  {
+    "ID": 27,
+    "Text": "Time to raise my APM!"
+  },
+  {
+    "ID": 28,
+    "Text": "Round start."
+  },
+  {
+    "ID": 29,
+    "Text": "Do not test me."
+  },
+  {
+    "ID": 30,
+    "Text": "Hold the line!"
+  },
+  {
+    "ID": 31,
+    "Text": "Objective secured."
+  },
+  {
+    "ID": 32,
+    "Text": "Stay awhile and listen."
+  },
+  {
+    "ID": 33,
+    "Text": "Move out!"
+  },
+  {
+    "ID": 34,
+    "Text": "Victory!"
+  },
+  {
+    "ID": 35,
+    "Text": "It's-a me, Mario!"
+  },
+  {
+    "ID": 36,
+    "Text": "Looking to trade?"
+  },
+  {
+    "ID": 37,
+    "Text": "Round lost."
+  },
+  {
+    "ID": 38,
+    "Text": "A man choses; a slave obeys."
+  },
+  {
+    "ID": 39,
+    "Text": "Do you like hurting other people?"
+  },
+  {
+    "ID": 40,
+    "Text": "Hands to yourself, sneak thief."
+  },
+  {
+    "ID": 41,
+    "Text": "Endure and survive."
+  },
+  {
+    "ID": 42,
+    "Text": "Heroes never die!"
+  },
+  {
+    "ID": 43,
+    "Text": "Watch the skies, traveler."
+  },
+  {
+    "ID": 44,
+    "Text": "You have died of dysentery."
+  },
+  {
+    "ID": 45,
+    "Text": "Wrk work."
+  },
+  {
+    "ID": 46,
+    "Text": "Praise the Sun!"
+  },
+  {
+    "ID": 47,
+    "Text": "Boomshakalaka!"
+  },
+  {
+    "ID": 48,
+    "Text": "You are not prepared!"
+  },
+  {
+    "ID": 49,
+    "Text": "Do a barrel roll!"
+  },
+  {
+    "ID": 50,
+    "Text": "I need a weapon."
+  },
+  {
+    "ID": 51,
+    "Text": "Rise and shine, Mr. Freeman."
+  },
+  {
+    "ID": 52,
+    "Text": "Go for the eyes, Boo!"
+  },
+  {
+    "ID": 53,
+    "Text": "For the Horde!"
+  },
+  {
+    "ID": 54,
+    "Text": "Requiescat in pace."
+  },
+  {
+    "ID": 55,
+    "Text": "Fus Ro Dah!"
+  },
+  {
+    "ID": 56,
+    "Text": "Hey! Listen!"
+  },
+  {
+    "ID": 57,
+    "Text": "Get over here!"
+  },
+  {
+    "ID": 58,
+    "Text": "Would you kindly?"
+  },
+  {
+    "ID": 59,
+    "Text": "We captured the point!"
+  },
+  {
+    "ID": 60,
+    "Text": "Stay out of my way."
+  },
+  {
+    "ID": 61,
+    "Text": "You must construct additional Pylons."
+  },
+  {
+    "ID": 62,
+    "Text": "We do what we must because we can."
+  },
+  {
+    "ID": 63,
+    "Text": "Contact left!"
+  },
+  {
+    "ID": 64,
+    "Text": "Rip and tear, until it is done."
+  },
+  {
+    "ID": 65,
+    "Text": "Need something?"
+  },
+  {
+    "ID": 66,
+    "Text": "reloed!"
+  },
+  {
+    "ID": 67,
+    "Text": "Shoryuken!"
+  },
+  {
+    "ID": 68,
+    "Text": "Round won."
+  },
+  {
+    "ID": 69,
+    "Text": "Defeat!"
+  },
+  {
+    "ID": 70,
+    "Text": "Got some rare things on sale, stranger!"
+  },
+  {
+    "ID": 71,
+    "Text": "I should go."
+  },
+  {
+    "ID": 72,
+    "Text": "You're too slow!"
+  },
+  {
+    "ID": 73,
+    "Text": "You must gathr your party before venturing forth."
+  },
+  {
+    "ID": 74,
+    "Text": "Need backup!"
+  },
+  {
+    "ID": 75,
+    "Text": "Thank you!"
+  },
+  {
+    "ID": 76,
+    "Text": "Good men mean well. We just don't always do well."
+  },
+  {
+    "ID": 77,
+    "Text": "Had enough yet?"
+  },
+  {
+    "ID": 78,
+    "Text": "Snake? Snake! Snaaaake!"
+  },
+  {
+    "ID": 79,
+    "Text": "What are you buyng?"
+  },
+  {
+    "ID": 80,
+    "Text": "Sudden death!"
+  },
+  {
+    "ID": 81,
+    "Text": "Objection!"
+  },
+  {
+    "ID": 82,
+    "Text": "Nothing is true; everything is permitted."
+  },
+  {
+    "ID": 83,
+    "Text": "I used to be an adventurer like you, then I took an arrow in the knee."
+  },
+  {
+    "ID": 84,
+    "Text": "All your base are belong to us."
+  },
+  {
+    "ID": 85,
+    "Text": "War. War never changes."
+  },
+  {
+    "ID": 86,
+    "Text": "Stop right there, criminal scum!"
+  },
+  {
+    "ID": 87,
+    "Text": "enemey spotted!"
+  },
+  {
+    "ID": 88,
+    "Text": "Finish him!"
+  },
+  {
+    "ID": 89,
+    "Text": "What is a man? A miserable little pile of secrets!"
+  },
+  {
+    "ID": 90,
+    "Text": "No lollyggging."
+  },
+  {
+    "ID": 91,
+    "Text": "Finish the fight."
+  },
+  {
+    "ID": 92,
+    "Text": "Thank you for helping us help you help us all."
+  },
+  {
+    "ID": 93,
+    "Text": "Stop! You violated teh law!"
+  },
+  {
+    "ID": 94,
+    "Text": "Hail to the king, baby."
+  },
+  {
+    "ID": 95,
+    "Text": "Thank you Mario! But our princess is in another castle!"
+  },
+  {
+    "ID": 96,
+    "Text": "War. War has changed."
+  },
+  {
+    "ID": 97,
+    "Text": "This is my favorite store on the Citadel."
+  },
+  {
+    "ID": 98,
+    "Text": "Prepare for unforeseen consequences."
+  },
+  {
+    "ID": 99,
+    "Text": "Die, die, die!"
+  }
+]
